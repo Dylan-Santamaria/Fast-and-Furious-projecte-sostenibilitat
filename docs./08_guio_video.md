@@ -89,6 +89,5 @@ Així podríem comprovar si MouBcn és útil i viable abans de plantejar-ne una 
 
 ### Enllaç a la presentació
 
-**Vídeo:** 
+**Vídeo en Drive:** https://drive.google.com/file/d/1TMnEKtZcJwnIxnREgqKN8qO9AYfRp5Oz/view?usp=sharing
 
-**Enllaç extern de visualització:**
