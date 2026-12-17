@@ -18,8 +18,8 @@
 
 **2- Comparar emissions estimades.** L’aplicació permetrà que la persona usuària pugui comparar les emissions de la ruta escollida amb les d’un trajecte equivalent en cotxe per entendre’n l’impacte ambiental. 
 
-  **Recorregut:** obrir una opció de ruta → seleccionar «Comparar amb cotxe» → veure l’estimació i com s’ha calculat. La millora depèn que les estimacions siguin fiables i que la persona triï una opció menys contaminant.
+  **Recorregut:** obrir una opció de ruta → seleccionar "Comparar amb cotxe" → veure l’estimació i com s’ha calculat. La millora depèn que les estimacions siguin fiables i que la persona triï una opció menys contaminant.
 
 **3- Registrar trajectes sostenibles i obtenir recompenses.** L’aplicació permetrà que la persona usuària pugui indicar que ha completat un trajecte sostenible per sumar punts i, si hi ha acords amb comerços, bescanviar-los per beneficis. 
 
-  **Recorregut:** obrir el trajecte → prémer «L’he fet» → veure els punts obtinguts i les recompenses disponibles. Aquesta funcionalitat dependrà dels acords amb els comerços participants.
+  **Recorregut:** obrir el trajecte → prémer "L’he fet" → veure els punts obtinguts i les recompenses disponibles. Aquesta funcionalitat dependrà dels acords amb els comerços participants.
